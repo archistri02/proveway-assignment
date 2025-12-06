@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  height: 475px;
+  justify-content: center;
+  padding: 40px;
+}
+
+.card {
+  width: 450px;
+  padding: 20px;
+}
+
+header h1 {
+  text-align: center;
+  color: #FF6B82;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.option-container {
+  border: 1.5px solid #C8C8C8;
+  padding: 16px;
+  margin-bottom: 16px;
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  gap: 12px;
+  cursor: pointer;
+  position: relative;
+}
+
+
+.option-container.active {
+  border-color: #FF6B82;
+  background: #ffe6ee;
+}
+
+.radio {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #C8C8C8;
+  border-radius: 50%;
+  display: inline-block;
+  margin-top: 6px;
+  position: relative;
+}
+
+.radio.checked {
+  border-color:#FF6B82;
+}
+
+.radio.checked::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  background:#FF6B82;
+  border-radius: 50%;
+}
+
+.label-top {
+  font-size: 12px;
+  font-weight: 600;
+  color: #777;
+  margin-bottom: 3px;
+}
+
+.column{
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.discount-tag {
+  background:#FF6B82;
+  color: white;
+  font-size: 12px;
+  padding: 3px 6px;
+  
+}
+
+.price {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  font-size: 12px;
+  color: #000000;
+  margin-top: 4px;
+}
+
+.most-popular {
+  background:#FF6B82;
+  color: white;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+
+.dropdowns {
+  grid-column: 1 / 4;
+  margin-top: 15px;
+  display: none;
+}
+
+.dropdowns .row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.dropdowns label {
+  width: 20px;
+  font-weight: bold;
+}
+
+select {
+  padding: 6px;
+   width: 90px;
+}
+
+.add-btn {
+  width: 100%;
+  background: 
+ #FF6B82;
+  color: white;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  border: none;  
+}
+
+.delivery{
+    color:
+ #FF6B82;
+    font-weight:600;
+}
+
+.total{
+    font-weight:700;
+    color:#000000;
+}
+
+
+.footer{
+    margin-top:12px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.copyright{
+    margin-top:8px;
+    text-align:right;
+    color:#C8C8C8;
+    font-size:12px;
+}
+
+
